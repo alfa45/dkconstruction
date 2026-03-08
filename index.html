@@ -72,19 +72,32 @@
 
 <section id="kapcsolat">
 
-<h2>Kapcsolat / Ajánlatkérés</h2>
+<h2>Ajánlatkérés</h2>
 
-<p class="phone">📞 +36 30 163 3878</p>
+<form action=https://formspree.io/f/mpqywyvl method="POST">
 
-<a class="callbtn" href="tel:+36301633878">Hívás most</a>
+<input type="text" name="name" placeholder="Név" required>
 
-<form class="contact">
+<input type="tel" name="phone" placeholder="Telefonszám" required>
 
-<input type="text" placeholder="Név" required>
-<input type="tel" placeholder="Telefonszám" required>
-<textarea placeholder="Milyen munkára kér ajánlatot?"></textarea>
+<input type="text" name="munka" placeholder="Milyen munkára kér ajánlatot?">
 
-<button type="submit">Ajánlatkérés</button>
+<textarea name="message" placeholder="Üzenet"></textarea>
+
+<button type="submit">Ajánlatkérés küldése</button>
+
+</form>
+
+<p class="phone">
+📞 +36 30 163 3878
+</p>
+
+<a class="call-btn big" href="tel:+36301633878">
+Hívás most
+</a>
+
+</section>
+
 
 </form>
 
